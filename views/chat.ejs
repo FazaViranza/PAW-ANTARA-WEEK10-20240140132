@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Toko Kita — AI Customer Support</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-mark">
+                ✦
+            </div>
+
+            <div>
+                <h2>Toko Kita</h2>
+                <span>AI Customer Support</span>
+            </div>
+
+        </div>
+
+
+        <nav class="nav-menu">
+
+            <a
+                href="/"
+                class="nav-link active"
+            >
+                <span class="nav-icon">◈</span>
+
+                Chat with AI
+            </a>
+
+
+            <a
+                href="/history"
+                class="nav-link"
+            >
+                <span class="nav-icon">◷</span>
+
+                Message History
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="system-card">
+
+                <div class="system-status">
+
+                    <span class="status-dot"></span>
+
+                    AI System Online
+
+                </div>
+
+                <p>
+                    Powered by Gemini AI
+                </p>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header class="topbar">
+
+            <div>
+
+                <p class="page-label">
+                    CUSTOMER SUPPORT
+                </p>
+
+                <h1>
+                    How can we help?
+                </h1>
+
+            </div>
+
+
+            <div class="online-indicator">
+
+                <span class="status-dot"></span>
+
+                AI Online
+
+            </div>
+
+        </header>
+
+
+        <!-- CHAT AREA -->
+        <section
+            class="chat-container"
+            id="chatContainer"
+        >
+
+            <div class="welcome-message">
+
+                <div class="bot-avatar">
+                    ✦
+                </div>
+
+
+                <div class="message-content">
+
+                    <div class="message-meta">
+
+                        <strong>
+                            Toko Kita Assistant
+                        </strong>
+
+                        <span>
+                            AI Customer Support
+                        </span>
+
+                    </div>
+
+
+                    <div class="message-bubble bot-bubble">
+
+                        Halo! 👋
+
+                        <br><br>
+
+                        Saya adalah AI Customer Support dari
+                        <strong>Toko Kita</strong>.
+
+                        Saya bisa membantu kamu mencari informasi
+                        mengenai produk, harga, dan stok yang tersedia.
+
+                        <br><br>
+
+                        Ada yang ingin kamu tanyakan?
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INPUT AREA -->
+        <section class="chat-composer">
+
+            <div class="consent-box">
+
+                <label class="consent-label">
+
+                    <input
+                        type="checkbox"
+                        id="saveHistory"
+                    >
+
+                    <span class="custom-checkbox"></span>
+
+
+                    <span class="consent-text">
+
+                        <strong>
+                            Simpan riwayat percakapan
+                        </strong>
+
+                        <small>
+                            Pesan dan balasan AI akan disimpan
+                            untuk ditampilkan kembali.
+                        </small>
+
+                    </span>
+
+                </label>
+
+            </div>
+
+
+            <form
+                id="chatForm"
+                class="message-form"
+            >
+
+                <textarea
+                    id="messageInput"
+                    placeholder="Tanyakan sesuatu tentang produk..."
+                    rows="1"
+                    required
+                ></textarea>
+
+
+                <button
+                    type="submit"
+                    id="sendButton"
+                    class="send-button"
+                >
+
+                    <span>
+                        Send
+                    </span>
+
+                    <span class="send-arrow">
+                        ↑
+                    </span>
+
+                </button>
+
+            </form>
+
+
+            <p class="input-hint">
+
+                AI hanya dapat menjawab pertanyaan terkait
+                produk Toko Kita.
+
+            </p>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="/js/chat.js"></script>
+
+</body>
+</html>
